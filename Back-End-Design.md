@@ -90,6 +90,22 @@ Returns a JSON object containing data about the target beacon assigned to the pl
         handle: "The Jackal"
 }
 
+***
+
+/kill/MAGIC_COOKIE   
+           
+protocol: GET
+
+Returns a JSON object containing data about the NEXT target beacon assigned to the player
+{
+        UUID: "DEADDEAD-DEAD-DEAD-DEAD-D1ED1ED1ED1E",
+        major: 1,
+        minor: 3,
+        color: "green",
+        handle: "The Jackal"
+}
+
+The kill function informs the server that the target has been killed.  The server should have enough state to know what the target was already.  It should then look up the target, and find its target.  The target of the target is then returned as the new NEXT target.
 
 ***
 
@@ -103,7 +119,11 @@ Verify ->
     prompt$ npm -v
     2.14.4
 
+***
 
+Tutorials followed:
+http://coenraets.org/blog/2012/10/creating-a-rest-api-using-node-js-express-and-mongodb/
+http://expressjs.com/guide/routing.html
 
 
 
