@@ -22,3 +22,28 @@ Time left in game
 Advanced
 
 Background mode (will probably run in foreground for hackathon)
+
+
+***
+
+Main application home page intent activity
+-> Enemy tracking and button
+
+Secondary page
+-> Users/Players handle/name
+-> Users beacon color ID etc
+-> Targets name/handle and beacon color/ID
+
+Third page
+-> Game stats
+
+Settings page
+-> Server address
+-> UUID for client
+
+
+
+
+
+
+
