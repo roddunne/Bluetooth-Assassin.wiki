@@ -121,6 +121,17 @@ Verify ->
 
 ***
 
+Execution notes:
+
+From terminal prompt (Mac OSX) first run:
+
+mongod --config /usr/local/etc/mongod.conf
+
+From terminal prompt in server directory run:
+node server.js
+
+***
+
 Tutorials followed:
 http://coenraets.org/blog/2012/10/creating-a-rest-api-using-node-js-express-and-mongodb/
 http://expressjs.com/guide/routing.html
