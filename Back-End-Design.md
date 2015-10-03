@@ -32,6 +32,7 @@ The full API for the bluetooth assassin server application consists of the follo
 ***
 
 /registered/MAGIC_COOKIE
+
 Protocol:GET
 
 Intended to be called at Android client application start up.  Asks the game server whether it knows about this client/player already.
@@ -44,21 +45,27 @@ Return JSON String "yes" or "no".
 /register
 
 Intended to be called if the server responds "no" to the previous Am I registered call.
+
 Protocol:POST
+
 Parameters a JSON array with a single String parameter named "MAGIC_COOKIE"
 
 e.g. curl -i -X POST -H 'Content-Type: application/json' -d '{"MAGIC_COOKIE": "AA:BB:CC:DD:EE:FF"}' http://localhost:8000/register 
 
 ***
 
-/handle/MAGIC_COOKIE 	        
+/handle/MAGIC_COOKIE
+ 	        
 Protocol:POST
+
 Parameters a JSON array with a single String parameter named "handle" and the value a string with the players online game name.
 
 ***
 
 /beacon/MAGIC_COOKIE
+
 Protocol:GET
+
 Returns a JSON object containing data about the beacon assigned to the player
 {
         UUID: "DEADDEAD-DEAD-DEAD-DEAD-D1ED1ED1ED1E",
@@ -70,8 +77,10 @@ Returns a JSON object containing data about the beacon assigned to the player
 
 ***
 
-/target/MAGIC_COOKIE            
+/target/MAGIC_COOKIE
+            
 Protocol:GET
+
 Returns a JSON object containing data about the target beacon assigned to the player
 {
         UUID: "DEADDEAD-DEAD-DEAD-DEAD-D1ED1ED1ED1E",
