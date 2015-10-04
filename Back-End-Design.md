@@ -60,6 +60,9 @@ Protocol:POST
 
 Parameters a JSON array with a single String parameter named "handle" and the value a string with the players online game name.
 
+
+e.g. curl -i -X POST -H 'Content-Type: application/json' -d '{"handle": "Player Game Name"}' http://localhost:8000/handle/COOKIE  
+
 ***
 
 /beacon/MAGIC_COOKIE
