@@ -114,6 +114,8 @@ The kill function informs the server that the target has been killed.  The serve
 
 Installation notes
 
+NodeJS
+
 MacOSX download pkg from https://nodejs.org/download/release/latest/ ->
 Run installer ->
 Verify ->
@@ -121,6 +123,16 @@ Verify ->
     v4.1.1
     prompt$ npm -v
     2.14.4
+
+
+
+Libraries/Packages/Modules for NodeJS
+
+npm install express
+npm install mongodb
+npm install body-parser
+
+Install mongodb http://www.mongodb.org/display/DOCS/Quickstart
 
 ***
 
